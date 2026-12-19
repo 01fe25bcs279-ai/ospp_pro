@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kernel Module Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kernel Module Simulator</h1>
+        <p>Simulate loading and unloading of operating system kernel modules</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>About the Simulator</h2>
+            <p>
+                This simulator demonstrates how kernel modules are loaded
+                and unloaded in an operating system. It also manages module
+                dependencies and prevents unloading modules that are
+                required by other loaded modules.
+            </p>
+        </section>
+
+        <section class="simulator">
+
+            <h2>Module Management</h2>
+
+            <div class="module-controls">
+
+                <label for="moduleSelect">Select Kernel Module:</label>
+
+                <select id="moduleSelect">
+                    <option value="">-- Select Module --</option>
+                </select>
+
+                <button id="loadBtn">Load Module</button>
+                <button id="unloadBtn">Unload Module</button>
+                <button id="listBtn">List Loaded Modules</button>
+
+            </div>
+
+            <div class="module-display">
+                <h3>Available Modules</h3>
+                <div id="availableModules"></div>
+            </div>
+
+            <div class="module-display">
+                <h3>Currently Loaded Modules</h3>
+                <div id="loadedModules">No modules loaded.</div>
+            </div>
+
+            <div class="module-display">
+                <h3>Execution Log</h3>
+                <div id="executionLog">
+                    <p>Simulator ready. Select a module to begin.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
